@@ -8,4 +8,6 @@ Discussed the rubric and made sure to add a user story (logging in to email appl
 
 Henry created the user stories in the wiki.
 
-Nathan worked heavily on the SRS to check and make sure it was correct.
+Nathan worked heavily on the SRS to check and make sure it was correct, and I helped him where I could.
+
+We ended the meeting by agreeing Nathan would send me the SRS with his final edits and I would turn it in.
