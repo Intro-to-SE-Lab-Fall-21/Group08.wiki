@@ -1,7 +1,7 @@
 # User Stories
 These user stories are just drafts. Some of them might be end up on the issues.
 
-Any stories with # means that the story has become a issue>
+Any stories with # means that the story has become a issue.
 
 ## Login for the first time [#6](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/6)
 As new user for the email client, I want to able to login into my email account so that I can look at my emails. 
