@@ -40,4 +40,7 @@ As an user, I want to attach documents to my email drafts before sending it so t
 ### Editing email drafts [#8](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/8)
 As an user, I want to edit my email drafts so that I can make any changes to my drafts.
 
+### Logout [#17](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/17)
+As new user for the email client, I want to able to login into my email account so that I can look at my emails.
+
 ## Archive
