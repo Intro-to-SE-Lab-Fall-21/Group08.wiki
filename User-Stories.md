@@ -33,7 +33,7 @@ As an user, I want to see my emails with subject and some text so that I can kno
 
 ### Writing new email [#7](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/7)
 As an user, I want to be able to write an new email so that I can write anything that I want.
-[Sequence Diagram for #7](https://app.diagrams.net/#G1kKmhc7BWvfz8wUsUSXtBsFERvfWXKqKg)
+
 
 ### Attaching documents to drafts [#9](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/9)
 As an user, I want to attach documents to my email drafts before sending it so that I can send documents to other people.
