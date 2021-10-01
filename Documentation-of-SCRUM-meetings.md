@@ -45,6 +45,6 @@ We discuss proceedings, development of the login procedure, and the sprint 2 dia
 
 10/1/21 - 6:10PM - 
 
-Henry and Matthew were present
+Nathan, Henry, and Matthew were present
 
-We discussed the sequence diagrams and finalizing Sprint 2 for grading
+We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 for grading
