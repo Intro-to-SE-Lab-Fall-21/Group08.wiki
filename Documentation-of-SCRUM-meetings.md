@@ -1,5 +1,7 @@
 ### SCRUM Meeting 1 (Sprint 1)
 
+9/10/21
+
 Nathan, Henry, and I planned to have our first meeting on Friday to finalize our SRS document and the Repository. 
 We discussed the system features and added more description to that section of the SRS
 Discussed the rubric and made sure to add a user story (logging in to email applications) 
@@ -10,29 +12,34 @@ We ended the meeting by agreeing Nathan would send me the SRS with his final edi
 ### SCRUM Meeting 2 (Sprint 2) 
 
 9/18/21 - 3:30PM - 4:00PM
+
 Nathan, Henry, and Matthew were present
 Discussed how sprint 2 should be conducted and discussed first implementation of core features.
 
 ### SCRUM Meeting 3 (Sprint 2)
 
 9/21/21 - 6:30PM - 7:45PM
+
 Nathan, Henry, and Matthew were present
 We began construction of the class diagram (to be completed later), and we assigned specific sequence diagrams to each team member. We discussed proceedings, and ideas about basic implementation.
 
 ### SCRUM Meeting 4 (Sprint 2)
 
 9/24/21 - 4:00PM - 4:30PM
+
 Nathan, Henry, and Matthew were present
 We discussed goals: Henry will build the initial login prompt, get user input, and continue working on Github repository. Matthew will research prospective hashing algorithms to secure data at rest. Nathaniel will work on database implementation, and pushing back data.
 
 ### SCRUM Meeting 5 (Sprint 2)
 
 9/27/21 - 6:10PM - 6:25PM
+
 Nathan and Henry were present
 We discuss proceedings, development of the login procedure, and the sprint 2 diagrams.
 
 ### SCRUM Meeting 6 (Sprint 2)
 
 10/1/21 - 6:10PM - 
+
 Henry and Matthew were present
 We discussed the sequence diagrams and finalizing Sprint 2 for grading
