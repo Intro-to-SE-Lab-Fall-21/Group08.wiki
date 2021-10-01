@@ -1,4 +1,4 @@
-SCRUM Meeting 1:
+### SCRUM Meeting 1:
 
 Nathan, Henry, and I planned to have our first meeting on Friday to finalize our SRS document and the Repository. 
 
