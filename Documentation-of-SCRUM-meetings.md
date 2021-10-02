@@ -43,8 +43,8 @@ We discuss proceedings, development of the login procedure, and the sprint 2 dia
 
 ### SCRUM Meeting 6 (Sprint 2)
 
-10/1/21 - 6:10PM - 
+10/1/21 - 6:10PM - 9:10PM
 
 Nathan, Henry, and Matthew were present
 
-We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 for grading
+We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 for grading.
