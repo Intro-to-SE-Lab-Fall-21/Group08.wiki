@@ -4,7 +4,7 @@
 
 ### Browsing through emails
 
-
+![Alt Text](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/blob/dev/docs/Browsing_Emails.png)
 
 ### Writing new email
 
@@ -12,7 +12,7 @@
 
 ### Attaching documents to drafts
 
-
+![Alt Text](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/blob/dev/docs/Attaching_Documents_to_Draft.png)
 
 ### Editing email drafts
 
