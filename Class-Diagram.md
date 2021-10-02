@@ -1,0 +1,1 @@
+![Alt Text](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/blob/dev/docs/Class_Diagram.png)
