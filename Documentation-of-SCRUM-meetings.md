@@ -48,3 +48,11 @@ We discuss proceedings, development of the login procedure, and the sprint 2 dia
 Nathan, Henry, and Matthew were present
 
 We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 for grading.
+
+### SCRUM Meeting 7 (Sprint 3) 
+
+9/18/21 - 9:25PM - 9:4PM
+
+Henry and Matthew were present
+
+Henry wanted to looked into the search feature and Matthew looked into the forward feature. UI changes were also discussed and are planning to improve the UI. We talked about the pytest module and Software testing. Plans for after the demo refactoring the code so its easier to read. Also maybe moving code into different files to make it easier to find bugs.
