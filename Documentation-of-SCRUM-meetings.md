@@ -51,7 +51,7 @@ We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 f
 
 ### SCRUM Meeting 7 (Sprint 3) 
 
-9/18/21 - 9:25PM - 10:00PM
+9/18/21 - 9:25PM - 10:45PM
 
 Henry and Matthew were present
 
