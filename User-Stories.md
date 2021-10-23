@@ -16,7 +16,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - Maintaining a list of mail servers can take time and effort.
 - Priority: High
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Enter email address
 2. Enter password
 3. Login
@@ -29,7 +29,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - The email client would need to handle changes to the user's mailbox including additions and removals.
 - Priority: Medium
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Be shown messages
 2. Press load more messages
 3. Be shown more messages
@@ -49,7 +49,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - Users would want to attach multiple files on a single draft.
 - Priority: High
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Attach document
 2. See some indication that the document is attached
 3. Send an email to themselves with attachment
@@ -62,7 +62,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - Edit the draft could mean some fancy fonts and headings.
 - Priority: Low
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Use some fancy draft editing features such as bold
 2. Send email to themselves
 3. Check the email with fancy text
@@ -74,7 +74,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - The application should clear user information since it contains sensitive information.
 - Priority: High
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Press the logout button
 2. Be taken to the login screen
 
@@ -85,7 +85,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - Search criteria can be extremely broad.
 - Priority: High
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Enter some text into the search bar
 2. Be shown the results whether the results are empty or not
 
@@ -96,7 +96,7 @@ Points are assigned based on the required effort needed to complete the user sto
   - Requires knowledge of how to fetch email and grab information from a fetched email to be used in forwarding message.
 - Priority: High
 
-#### Steps for acceptable criteria
+Steps for acceptable criteria
 1. Be taken to page where to forward the message
 2. See the subject containing the original message's subject with indication of forward such as "Fwd: <original subject>"
 3. See the body content copied from the original message
