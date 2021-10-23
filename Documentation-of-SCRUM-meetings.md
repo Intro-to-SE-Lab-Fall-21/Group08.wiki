@@ -51,8 +51,24 @@ We discussed the sequence diagrams, the class diagram, and finalizing Sprint 2 f
 
 ### SCRUM Meeting 7 (Sprint 3) 
 
-9/18/21 - 9:25PM - 10:45PM
+10/18/21 - 9:25PM - 10:45PM
 
 Henry and Matthew were present
 
-Henry wanted to looked into the search feature and Matthew looked into the forward feature. UI changes were also discussed and are planning to improve the UI. We talked about the pytest module and Software testing. Plans for after the demo refactoring the code so its easier to read. Also maybe moving code into different files to make it easier to find bugs.
+Henry wanted to look into the search feature and Matthew looked into the forward feature. UI changes were also discussed and are planning to improve the UI. We talked about the pytest module and Software testing. Plans for after the demo refactoring the code so its easier to read. Also maybe moving code into different files to make it easier to find bugs.
+
+### SCRUM Meeting 8 (Sprint 3)
+
+10/19/2021 - 6:30PM - 12:35AM
+
+Nathan, Henry and Matthew were present.
+
+We discussed the addition requirements for sprint 3. Matthew worked on the forwarding messages functionality. Henry and Nathan continued working on the inbox and the file attachment functionalities. Lastly Nathan styled the webpages with CSS.
+
+### SCRUM Meeting 9 (Sprint 3)
+
+10/19/2021 - 2:50PM - 11:59PM
+
+Nathan, Henry and Matthew were present.
+
+As a team we filled out the Test Case and Outcomes document. Nathan and Henry built some test cases on Travis CI. Nathan created the class structure and encapsulated the data for app.py.
