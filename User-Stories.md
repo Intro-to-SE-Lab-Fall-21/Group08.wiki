@@ -8,7 +8,8 @@ Points are assigned based on the required effort needed to complete the user sto
 
 ## Issues
 
-### Login for the first time [#6](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/6)
+### Login for the first time
+- Issue: [#6](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/6)
 - Description: As new user for the email client, I want to able to login into my email account so that I can look at my emails. 
 - Points: 3
 - Risks:
@@ -22,7 +23,8 @@ Steps for acceptable criteria
 3. Login
 4. Be redirected to the inbox
 
-### Browsing through emails [#10](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/10)
+### Browsing through emails
+- Issue: [#10](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/10)
 - Description: As an user, I want to see my emails with subject and some text so that I can know which email that I am looking for.
 - Points: 1
 - Risks:
@@ -34,14 +36,16 @@ Steps for acceptable criteria
 2. Press load more messages
 3. Be shown more messages
 
-### Writing new email [#7](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/7)
+### Writing new email
+- Issue: [#7](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/7)
 - Description: As an user, I want to be able to write an new email so that I can write anything that I want.
 - Points: 3
 - Risks:
   - The user might want fancy writing features such as headings, fonts, font sizes, and so on.
 - Priority: High
 
-### Attaching documents to drafts [#9](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/9)
+### Attaching documents to drafts
+- Issue: [#9](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/9)
 - Description: As an user, I want to attach documents to my email drafts before sending it so that I can send documents to other people.
 - Points: 1
 - Risks:
@@ -55,7 +59,8 @@ Steps for acceptable criteria
 3. Send an email to themselves with attachment
 4. See an email with attachment that they send themselves
 
-### Editing email drafts [#8](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/8)
+### Editing email drafts
+- Issue: [#8](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/8)
 - Description: As an user, I want to edit my email drafts so that I can make any changes to my drafts.
 - Points: 3
 - Risks:
@@ -67,7 +72,8 @@ Steps for acceptable criteria
 2. Send email to themselves
 3. Check the email with fancy text
 
-### Logout [#17](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/17)
+### Logout
+- Issue: [#17](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/17)
 - Description: As new user for the email client, I want to able to login into my email account so that I can look at my emails.
 - Points: 1
 - Risks:
@@ -78,7 +84,8 @@ Steps for acceptable criteria
 1. Press the logout button
 2. Be taken to the login screen
 
-### Searching emails [#37](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/37)
+### Searching emails
+- Issue: [#37](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/37)
 - Description: As an user, I want to be able to search emails in my inbox so that I can find an email that I am looking for.
 - Points: 1
 - Risks:
@@ -89,7 +96,8 @@ Steps for acceptable criteria
 1. Enter some text into the search bar
 2. Be shown the results whether the results are empty or not
 
-### Forwarding emails to other users [#39](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/39)
+### Forwarding emails to other users
+- Issue: [#39](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/39)
 - Description: As an user, I want to forward emails to other users so that other users can get forwarded emails from me.
 - Points: 2
 - Risks:
