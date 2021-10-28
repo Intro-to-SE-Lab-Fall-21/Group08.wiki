@@ -1,4 +1,3 @@
-# User Stories
 Any stories with # means that an issue exists to refer to.
 
 Points are assigned based on the required effort needed to complete the user story. 
@@ -125,5 +124,11 @@ As an user, I want to search emails by date range so that I can find an email wi
 
 ### Searching emails by combination of two or more filters
 As an user, I want to search emails using combination of two or more filters so that I can filter my emails and find an email that I want.
+
+### Open the drafts folder
+As an user, I want to open a draft folder so that I can see my drafts.
+
+### Open the deleted folder
+As an user, I want to open a deleted emails folder so that I can see my deleted emails.
 
 ## Archive
