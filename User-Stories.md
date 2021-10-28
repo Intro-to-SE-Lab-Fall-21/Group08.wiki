@@ -43,6 +43,13 @@ Steps for acceptable criteria
   - The user might want fancy writing features such as headings, fonts, font sizes, and so on.
 - Priority: High
 
+Steps for acceptable criteria
+1. Go to page where to write a new email
+2. Use fancy editing features such as bold and so on
+3. Be shown the fancy text using the editing features
+4. Send an email with fancy text to themselves or someone else
+5. Find out if the sent email does contain the fancy text
+
 ### Attaching documents to drafts
 - Issue: [#9](https://github.com/Intro-to-SE-Lab-Fall-21/Group08/issues/9)
 - Description: As an user, I want to attach documents to my email drafts before sending it so that I can send documents to other people.
